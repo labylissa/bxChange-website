@@ -84,16 +84,6 @@ export function HomePage() {
                 {c.home.hero.ctaSecondary}
               </Link>
             </div>
-            {/* L'essai de six mois ne vivait que sur la page Tarifs, c'est-à-dire
-                après que le visiteur a décidé de s'y rendre. C'est pourtant ce
-                qui lève l'objection « personne ne l'utilise encore » : il se dit
-                à côté du bouton, pas deux pages plus loin. */}
-            <p className="mt-5 hidden text-sm text-ink-500 sm:block">
-              {c.home.hero.pilot}{' '}
-              <Link to={path('pricing')} className="font-semibold text-teal-500 hover:underline">
-                {c.home.hero.pilotLink}
-              </Link>
-            </p>
             <ul className="mt-7 hidden space-y-2.5 sm:block">
               {c.home.hero.proofs.map((preuve) => (
                 <li key={preuve} className="flex items-start gap-2.5 text-sm text-ink-600">
@@ -383,7 +373,6 @@ export function HomePage() {
       <CtaBand
         title={c.home.finalCta.title}
         subtitle={c.home.finalCta.subtitle}
-        note={c.home.finalCta.note}
         secondary={{ label: c.home.finalCta.secondary, href: '/brochure-bxflow.pdf' }}
       />
     </>

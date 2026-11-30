@@ -38,9 +38,9 @@ export const es: Translation = {
         'Cómo se instala bxFlow: alojado por nosotros o en sus servidores, detrás de su cortafuegos. Requisitos, etapas, validación, copias de seguridad y actualizaciones.',
     },
     pricing: {
-      title: 'Precios — bxFlow | Seis meses sin factura, después tramos a medida',
+      title: 'Precios — bxFlow | Tramos a medida',
       description:
-        'Tres tramos adaptados a su tamaño y a sus necesidades. Empiece con seis meses sin factura. Solicite un presupuesto personalizado.',
+        'Tres tramos adaptados a su tamaño y a sus necesidades. Empiece con un proyecto piloto. Solicite un presupuesto personalizado.',
     },
     contact: {
       title: 'Contacto y demostración — bxFlow',
@@ -805,8 +805,8 @@ export const es: Translation = {
     },
     pilot: {
       badge: 'Para empezar',
-      title: 'Seis meses sin factura',
-      text: 'Un alcance acotado —uno o dos procesos, un equipo— para medir los resultados sobre sus propios expedientes antes de ampliar. Alojado por nosotros o instalado en sus servidores, con la puesta en marcha y la configuración acompañadas. Al cabo de los seis meses, la suscripción empieza a la tarifa acordada, salvo que usted la cancele.',
+      title: 'Empiece con un proyecto piloto',
+      text: 'Un alcance acotado —uno o dos procesos, un equipo— para medir los resultados sobre sus propios expedientes antes de ampliar. Alojado por nosotros o instalado en sus servidores, con la puesta en marcha y la configuración acompañadas.',
       cta: 'Solicitar un presupuesto piloto',
     },
     tiersLabel: 'Tres alcances tipo',

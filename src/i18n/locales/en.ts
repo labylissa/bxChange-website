@@ -49,7 +49,7 @@ export const en: Translation = {
     pricing: {
       title: 'Pricing — bxFlow | Pilot licence and tailored tiers',
       description:
-        'Three tiers matched to your size and needs. Start with six months free of charge. Request a custom quote.',
+        'Three tiers matched to your size and needs. Start with a pilot. Request a custom quote.',
     },
     contact: {
       title: 'Contact & demo — bxFlow',
@@ -124,8 +124,6 @@ export const en: Translation = {
         'Expense report, supplier invoice, client onboarding, insurance claim: every case follows its steps, roles and approvals, with a history that stands as evidence. More than 70 ready-to-use processes, hosted by us or installed on your own servers.',
       ctaPrimary: 'Request a demo',
       ctaSecondary: 'See available processes',
-      pilot: 'Six months with no invoice to get started — one or two processes, one team.',
-      pilotLink: 'See the terms',
       trust: 'More than 70 processes ready to run today.',
       proofs: [
         'Installable on your servers, with no vendor access at all',
@@ -247,7 +245,6 @@ export const en: Translation = {
       title: 'Let’s see what bxFlow can run for you',
       subtitle: 'One hour, focused on your processes. No commitment.',
       cta: 'Request a demo',
-      note: 'And if you take it further: six months with no invoice on a first process.',
       secondary: 'Download the brochure (PDF)',
     },
   },
@@ -912,8 +909,8 @@ export const en: Translation = {
     },
     pilot: {
       badge: 'To get started',
-      title: 'Six months, no invoice',
-      text: 'A focused scope — one or two processes, one team — to measure results on your own cases before scaling. Hosted by us or installed on your servers, with onboarding and configuration supported. After six months the subscription starts at the agreed rate, unless you cancel.',
+      title: 'Start with a pilot',
+      text: 'A focused scope — one or two processes, one team — to measure results on your own cases before scaling. Hosted by us or installed on your servers, with onboarding and configuration supported.',
       cta: 'Request a pilot quote',
     },
     tiersLabel: 'Three typical scopes',
@@ -1010,7 +1007,6 @@ export const en: Translation = {
       'A demo tailored to your sector and needs',
       'Concrete answers to your questions, live',
       'A clear estimate of what bxFlow can automate for you',
-      'Six months with no invoice if you decide to go further, on a focused scope',
     ],
     duration: '1 hour',
     durationLabel: 'Duration',

@@ -49,9 +49,9 @@ export const fr = {
         'Comment bxFlow s’installe : hébergé chez nous, ou sur vos serveurs derrière votre pare-feu. Prérequis, étapes, recette, sauvegardes, mises à jour.',
     },
     pricing: {
-      title: 'Tarifs — bxFlow | Six mois sans facture, puis paliers sur mesure',
+      title: 'Tarifs — bxFlow | Paliers sur mesure',
       description:
-        'Trois paliers adaptés à votre taille et à vos besoins. Commencez par six mois sans facture. Demandez un devis personnalisé.',
+        'Trois paliers adaptés à votre taille et à vos besoins. Commencez par un pilote. Demandez un devis personnalisé.',
     },
     contact: {
       title: 'Contact & démo — bxFlow',
@@ -129,8 +129,6 @@ export const fr = {
         'Note de frais, facture fournisseur, entrée en relation, sinistre : chaque dossier suit ses étapes, ses rôles et ses validations, avec un historique qui fait foi. Plus de 70 processus prêts à l’emploi, hébergés chez nous ou installés sur vos serveurs.',
       ctaPrimary: 'Demander une démo',
       ctaSecondary: 'Voir les processus disponibles',
-      pilot: 'Six mois sans facture pour démarrer — un ou deux processus, une équipe.',
-      pilotLink: 'Voir les conditions',
       trust: 'Plus de 70 processus prêts à démarrer dès aujourd’hui.',
       proofs: [
         'Installable sur vos serveurs, sans aucun accès de l’éditeur',
@@ -256,7 +254,6 @@ export const fr = {
       subtitle:
         'Une heure, centrée sur vos processus. Sans engagement.',
       cta: 'Demander une démo',
-      note: 'Et si vous allez plus loin : six mois sans facture sur un premier processus.',
       secondary: 'Télécharger la brochure (PDF)',
     },
   },
@@ -936,8 +933,8 @@ export const fr = {
     },
     pilot: {
       badge: 'Pour commencer',
-      title: 'Six mois sans facture',
-      text: 'Un périmètre ciblé — un ou deux processus, une équipe — pour mesurer les résultats sur vos propres dossiers avant d’étendre. Hébergé chez nous ou installé sur vos serveurs, mise en route et paramétrage accompagnés. Au terme des six mois, l’abonnement démarre au tarif convenu, sauf résiliation de votre part.',
+      title: 'Commencez par un pilote',
+      text: 'Un périmètre ciblé — un ou deux processus, une équipe — pour mesurer les résultats sur vos propres dossiers avant d’étendre. Hébergé chez nous ou installé sur vos serveurs, mise en route et paramétrage accompagnés.',
       cta: 'Demander un devis pilote',
     },
     tiersLabel: 'Trois périmètres types',
@@ -1036,7 +1033,6 @@ export const fr = {
       'Une démonstration adaptée à votre secteur et à vos besoins',
       'Des réponses concrètes à vos questions, en direct',
       'Une estimation claire de ce que bxFlow peut automatiser chez vous',
-      'Six mois sans facture si vous décidez d’aller plus loin, sur un périmètre ciblé',
     ],
     duration: '1 heure',
     durationLabel: 'Durée',
