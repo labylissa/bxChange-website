@@ -78,10 +78,7 @@ export function HomePage() {
                 {c.home.hero.ctaSecondary}
               </Link>
             </div>
-            {/* L'essai de six mois ne vivait que sur la page Tarifs, c'est-à-dire
-                après que le visiteur a décidé de s'y rendre. C'est pourtant ce
-                qui lève l'objection « personne ne l'utilise encore » : il se dit
-                à côté du bouton, pas deux pages plus loin. */}
+            {/* Le prix d'entrée se dit à côté du bouton, pas deux pages plus loin. */}
             <p className="mt-5 text-sm text-ink-500">
               {c.home.hero.pilot}{' '}
               <Link to={path('pricing')} className="font-semibold text-teal-500 hover:underline">

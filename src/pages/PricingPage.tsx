@@ -7,18 +7,12 @@ import { useContent } from '@/hooks/useContent';
 import { useLang } from '@/hooks/useLang';
 
 /**
- * Tarifs : une base de calcul dite, et trois périmètres types.
+ * Tarifs : des packs annuels à prix affiché.
  *
- * La page alignait trois cartes identiques portant « Sur devis », et une
- * mention « Le plus choisi » sur celle du milieu. Trois fois « Sur devis »,
- * c'est la structure d'une grille tarifaire sans son information : la page
- * paraissait cacher quelque chose. Et « Le plus choisi » sans client affiché
- * est une affirmation invérifiable, qu'un DSI relève et qui entame le reste.
- *
- * Le chiffrage reste sur devis — c'est l'usage pour ce type de logiciel — mais
- * la page dit sur QUOI il repose : les utilisateurs actifs et les processus en
- * service. Les cartes décrivent des périmètres, pas des prix qu'elles ne
- * donnent pas.
+ * Les packs ne diffèrent que par le volume (utilisateurs et processus), qui
+ * correspond aux plafonds des licences du produit ; aucune fonction n'est
+ * réservée à un pack. Le prix par utilisateur vaut pour un pack entièrement
+ * utilisé, et la page le dit.
  */
 export function PricingPage() {
   const c = useContent();
@@ -59,12 +53,16 @@ export function PricingPage() {
       {/* Périmètres types */}
       <Section className="pt-0">
         <SectionHeading title={c.pricing.tiersLabel} subtitle={c.pricing.quoteLine} />
-        <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
+        <div className="mt-12 grid items-stretch gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {c.pricing.tiers.map((tier, i) => (
             <Reveal key={tier.name} delay={i * 120} from="up" className="h-full">
-              <div className="flex h-full flex-col rounded-2xl border border-ink-100 bg-white p-8 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover">
+              <div className="flex h-full flex-col rounded-2xl border border-ink-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover">
                 <h3 className="font-display text-2xl font-bold text-navy-900">{tier.name}</h3>
                 <p className="mt-2 border-b border-ink-100 pb-5 text-sm text-ink-500">{tier.tagline}</p>
+
+                <p className="mt-6 font-display text-3xl font-bold text-navy-900">{tier.price}</p>
+                <p className="text-sm text-ink-500">{tier.period}</p>
+                <p className="mt-1 text-sm font-semibold text-teal-500">{tier.perUser}</p>
 
                 <ul className="mt-6 flex-1 space-y-3">
                   {tier.features.map((f, j) => (
