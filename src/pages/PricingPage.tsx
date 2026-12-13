@@ -16,20 +16,35 @@ import { useLang } from '@/hooks/useLang';
  */
 export function PricingPage() {
   const c = useContent();
-  const { path } = useLang();
+  const { lang, path } = useLang();
+  // La bannière porte son texte en français : les autres langues gardent l'en-tête écrit.
+  const banniere = lang === 'fr';
 
   return (
     <>
       <Seo page="pricing" title={c.meta.pricing.title} description={c.meta.pricing.description} />
 
-      {/* Sans le schéma animé : on arrive ici avec une question de budget,
-          pas pour voir le moteur tourner. */}
-      <PageHero
-        eyebrow={c.pricing.hero.eyebrow}
-        title={c.pricing.hero.title}
-        subtitle={c.pricing.hero.subtitle}
-        flow={false}
-      />
+      {/* Sous 768 px, le texte de l'image serait illisible : on y garde l'en-tête
+          écrit, qui reste au-delà le titre lu par les lecteurs d'écran. */}
+      <div className={banniere ? 'md:sr-only' : undefined}>
+        <PageHero
+          eyebrow={c.pricing.hero.eyebrow}
+          title={c.pricing.hero.title}
+          subtitle={c.pricing.hero.subtitle}
+          flow={false}
+        />
+      </div>
+      {banniere && (
+        <Link to={path('contact')} className="mx-auto hidden max-w-[1600px] border-b border-ink-100 md:block">
+          <img
+            src="/tarifs-banniere-fr.webp"
+            width={1881}
+            height={836}
+            alt="Pilotez vos processus avec bxFlow : à partir de 3 $ par utilisateur et par mois avec engagement annuel. Demander une démonstration."
+            className="h-auto w-full"
+          />
+        </Link>
+      )}
 
       {/* Offre pilote */}
       <Section>
