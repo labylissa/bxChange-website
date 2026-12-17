@@ -212,6 +212,11 @@ export const en: Translation = {
       title: 'Not a mock-up: the screens your teams will use',
       subtitle:
         'Captured from the application on demonstration cases. People, clients and amounts are fictitious; the rest is the product.',
+      video: {
+        title: 'A loan request, from entry to disbursement',
+        text: 'Four roles, one case, and the core banking system updated directly: the process, the connection, the disbursement, the letters and the audit trail, in 4 minutes. Narrated in French; data is fictitious.',
+        frameTitle: 'bxFlow demonstration: a loan request, from entry to disbursement in the core banking system',
+      },
       items: [
         {
           title: 'The process, drawn',
