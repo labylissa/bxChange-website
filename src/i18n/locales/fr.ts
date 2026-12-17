@@ -220,6 +220,11 @@ export const fr = {
       title: 'Pas une maquette : les écrans que vos équipes utiliseront',
       subtitle:
         'Captures de l’application, prises sur des dossiers de démonstration. Personnes, clients et montants sont fictifs ; le reste est le produit.',
+      video: {
+        title: 'Une demande de crédit, de la saisie au décaissement',
+        text: 'Quatre rôles, un seul dossier, et le core banking mis à jour directement : le process, le branchement, le décaissement, les courriers et l’audit, en 4 minutes. Les données sont fictives.',
+        frameTitle: 'Démonstration bxFlow : une demande de crédit, de la saisie au décaissement dans le core banking',
+      },
       items: [
         {
           title: 'Le processus, dessiné',

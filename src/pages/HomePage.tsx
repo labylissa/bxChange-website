@@ -3,6 +3,7 @@ import { Seo } from '@/components/Seo';
 import { Section, SectionHeading, CtaBand } from '@/components/ui';
 import { Icons, ProcessIcon } from '@/components/Icon';
 import { Capture } from '@/components/Capture';
+import { VideoYoutube } from '@/components/VideoYoutube';
 import { SuiviDossier } from '@/components/WorkflowAnimation';
 import { ProcessCard } from '@/components/ProcessCard';
 import { Reveal } from '@/components/Reveal';
@@ -171,7 +172,14 @@ export function HomePage() {
             subtitle={c.home.shots.subtitle}
           />
         </Reveal>
-        <div className="mt-12 grid gap-10 lg:grid-cols-3">
+        <Reveal>
+          <div className="mx-auto mt-12 max-w-4xl">
+            <VideoYoutube id="ki13AP8U5IM" titre={c.home.shots.video.frameTitle} />
+            <h3 className="mt-5 text-lg font-semibold text-navy-900">{c.home.shots.video.title}</h3>
+            <p className="mt-1 text-sm leading-relaxed text-ink-500">{c.home.shots.video.text}</p>
+          </div>
+        </Reveal>
+        <div className="mt-14 grid gap-10 lg:grid-cols-3">
           {([
             ['concepteur-dos', 'lg:col-span-3'],
             ['dossier-note-de-frais', 'lg:col-span-2'],
